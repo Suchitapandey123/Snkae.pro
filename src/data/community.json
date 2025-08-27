@@ -1,0 +1,58 @@
+{
+    "posts": [
+      {
+        "id": "1",
+        "author": "SnakeMaster99",
+        "avatar": "🐍",
+        "title": "Just hit 2500 points on Hard mode!",
+        "content": "Finally broke my personal record after weeks of practice. The key was staying calm in the final stretch...",
+        "timestamp": "2 hours ago",
+        "replies": 12,
+        "likes": 45,
+        "category": "Achievement"
+      },
+      {
+        "id": "2",
+        "author": "GridConqueror",
+        "avatar": "👑",
+        "title": "Weekly Challenge: Spiral Strategy",
+        "content": "This week's challenge focuses on spiral patterns. Who can create the most efficient spiral route?",
+        "timestamp": "5 hours ago",
+        "replies": 8,
+        "likes": 23,
+        "category": "Challenge"
+      },
+      {
+        "id": "3",
+        "author": "NeonGamer",
+        "avatar": "⚡",
+        "title": "New player looking for tips",
+        "content": "Hey everyone! Just started playing and loving the game. Any beginner tips would be appreciated!",
+        "timestamp": "1 day ago",
+        "replies": 15,
+        "likes": 18,
+        "category": "Help"
+      }
+    ],
+    "events": [
+      {
+        "title": "Weekly Tournament",
+        "date": "Saturday, 8 PM EST",
+        "participants": 156,
+        "prize": "🏆 Champion Badge"
+      },
+      {
+        "title": "Speed Challenge",
+        "date": "Sunday, 3 PM EST",
+        "participants": 89,
+        "prize": "⚡ Speed Demon Title"
+      }
+    ],
+    "stats": {
+      "totalMembers": 12847,
+      "onlineNow": 1234,
+      "postsToday": 89,
+      "highScoreRecord": 3456
+    }
+  }
+  

@@ -1,0 +1,64 @@
+{
+  "games": [
+    {
+      "id": 1,
+      "title": "Classic Snake",
+      "description": "The traditional snake game experience. Grow as long as possible without hitting yourself.",
+      "image": "/images/classic-snake.jpg",
+      "difficulty": "Easy",
+      "players": "1",
+      "highScore": 2450,
+      "features": ["Traditional gameplay", "Increasing speed", "Wall collisions"],
+      "rules": ["Use arrow keys to control the snake", "Eat food to grow longer", "Avoid hitting walls or yourself"],
+      "meta": {
+        "title": ["Classic Snake | Play Traditional Snake Game Online"],
+        "description": "Play Classic Snake online for free. Relive the traditional snake game experience — grow your snake, eat food, and avoid walls or yourself."
+      }
+    },
+    {
+      "id": 2,
+      "title": "Multiplayer Arena",
+      "description": "Compete against other players in real-time. Be the last snake standing!",
+      "image": "/images/multiplayer-arena.jpg",
+      "difficulty": "Medium",
+      "players": "2-10",
+      "highScore": 5870,
+      "features": ["Real-time multiplayer", "Global leaderboard", "Custom skins"],
+      "rules": ["Eliminate other snakes by making them crash", "Collect power-ups", "Control territory"],
+      "meta": {
+        "title": ["Multiplayer Arena | Battle Snakes Online"],
+        "description": "Join Multiplayer Arena and compete against players worldwide. Be the last snake standing, collect power-ups, and climb the global leaderboard."
+      }
+    },
+    {
+      "id": 3,
+      "title": "Time Attack",
+      "description": "Race against the clock to achieve the highest score before time runs out.",
+      "image": "/images/time-attack.jpg",
+      "difficulty": "Hard",
+      "players": "1",
+      "highScore": 3240,
+      "features": ["60-second time limit", "Bonus time pickups", "Score multipliers"],
+      "rules": ["Score as many points as possible in 60 seconds", "Collect clocks to add time", "Bigger food gives more points"],
+      "meta": {
+        "title": ["Time Attack | Snake Game with a Timer"],
+        "description": "Play Time Attack mode and challenge yourself to score the highest within 60 seconds. Collect clocks, multipliers, and race against the clock!"
+      }
+    },
+    {
+      "id": 4,
+      "title": "Maze Challenge",
+      "description": "Navigate through complex mazes while avoiding obstacles and collecting food.",
+      "image": "/images/maze-challenge.jpg",
+      "difficulty": "Hard",
+      "players": "1",
+      "highScore": 4120,
+      "features": ["Procedurally generated mazes", "Moving obstacles", "Teleporters"],
+      "rules": ["Find your way through the maze", "Avoid moving obstacles", "Use teleporters strategically"],
+      "meta": {
+        "title": ["Maze Challenge | Snake in a Maze Adventure"],
+        "description": "Test your skills in Maze Challenge. Navigate complex mazes, dodge moving obstacles, and use teleporters to survive and score big."
+      }
+    }
+  ]
+}

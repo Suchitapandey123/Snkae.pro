@@ -1,0 +1,57 @@
+{
+    "tutorials": [
+      {
+        "id": "basics",
+        "title": "Snake Basics",
+        "description": "Learn the fundamental controls and rules of the classic Snake game.",
+        "difficulty": "Beginner",
+        "icon": "BookOpen",
+        "tips": [
+          "Use arrow keys to control direction",
+          "Eat red food to grow longer",
+          "Avoid hitting walls or yourself",
+          "Plan your moves ahead of time"
+        ]
+      },
+      {
+        "id": "speed-strategies",
+        "title": "Speed Strategies",
+        "description": "Master advanced techniques to achieve higher scores in faster gameplay.",
+        "difficulty": "Intermediate",
+        "icon": "Zap",
+        "tips": [
+          "Create spirals to buy time",
+          "Use the edges effectively",
+          "Practice quick direction changes",
+          "Learn to predict food placement"
+        ]
+      },
+      {
+        "id": "precision-control",
+        "title": "Precision Control",
+        "description": "Develop pixel-perfect control for navigating tight spaces.",
+        "difficulty": "Advanced",
+        "icon": "Target",
+        "tips": [
+          "Master the timing of turns",
+          "Use wall-hugging techniques",
+          "Practice corner navigation",
+          "Develop muscle memory"
+        ]
+      },
+      {
+        "id": "mental-strategies",
+        "title": "Mental Game",
+        "description": "Psychological strategies for maintaining focus during long games.",
+        "difficulty": "Intermediate",
+        "icon": "Brain",
+        "tips": [
+          "Stay calm under pressure",
+          "Develop pattern recognition",
+          "Practice breathing techniques",
+          "Set incremental goals"
+        ]
+      }
+    ]
+  }
+  

@@ -1,0 +1,83 @@
+{
+    "players": [
+      {
+        "rank": 1,
+        "name": "SnakeMaster99",
+        "score": 2450,
+        "level": "HARD",
+        "avatar": "🐍",
+        "gamesPlayed": 1247,
+        "lastActive": "2 hours ago"
+      },
+      {
+        "rank": 2,
+        "name": "GridConqueror",
+        "score": 2180,
+        "level": "HARD",
+        "avatar": "👑",
+        "gamesPlayed": 892,
+        "lastActive": "5 hours ago"
+      },
+      {
+        "rank": 3,
+        "name": "NeonGamer",
+        "score": 1950,
+        "level": "MEDIUM",
+        "avatar": "⚡",
+        "gamesPlayed": 634,
+        "lastActive": "1 day ago"
+      },
+      {
+        "rank": 4,
+        "name": "PixelHunter",
+        "score": 1820,
+        "level": "HARD",
+        "avatar": "🎯",
+        "gamesPlayed": 567,
+        "lastActive": "3 hours ago"
+      },
+      {
+        "rank": 5,
+        "name": "RetroVibes",
+        "score": 1650,
+        "level": "MEDIUM",
+        "avatar": "🕹️",
+        "gamesPlayed": 445,
+        "lastActive": "6 hours ago"
+      },
+      {
+        "rank": 6,
+        "name": "CodeSlither",
+        "score": 1480,
+        "level": "MEDIUM",
+        "avatar": "💻",
+        "gamesPlayed": 389,
+        "lastActive": "12 hours ago"
+      },
+      {
+        "rank": 7,
+        "name": "ArcadeKing",
+        "score": 1320,
+        "level": "EASY",
+        "avatar": "👾",
+        "gamesPlayed": 234,
+        "lastActive": "1 day ago"
+      },
+      {
+        "rank": 8,
+        "name": "GameChaser",
+        "score": 1150,
+        "level": "MEDIUM",
+        "avatar": "🏃",
+        "gamesPlayed": 178,
+        "lastActive": "2 days ago"
+      }
+    ],
+    "stats": {
+      "totalPlayers": 12847,
+      "onlineNow": 1234,
+      "gamesPlayedToday": 5678,
+      "highScoreRecord": 3456
+    }
+  }
+  
